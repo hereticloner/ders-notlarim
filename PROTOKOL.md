@@ -30,21 +30,42 @@ veya yeni bir ders için:
    Her sözlük dosyasının başında **hangi sayfalara ait olduğu** yazılı
    (`sayfa:` alanı + başlıkta aralık) ve hangi sayfa notlarına ait olduğu listelenir.
 
-3. **Almanca ve Türkçe alt alta ayrı paragraflar hâlinde yazılır.**
+3. **Almanca üstte, Türkçe altta. Cümle yapısı B1 — kelime ve kavram serbest.**
+   Kural **tüm kaynaklar** için geçerli: Almanca kaynak, Türkçe kaynak (Almanca blok B1
+   cümleli çeviri/özet olur) ve İngilizce kaynak dahil. **Başlıklar iki dilli** yazılır:
+   `## Themen oder Methoden? — Konular mı, Yöntemler mi?`
 
  ```
- Almanca açıklama veya metin paragrafı.
+ Die Komparatistik fragt, wie zwei Texte zusammenkommen. Man kann ein Thema
+ vergleichen oder eine Methode.
 
- Türkçe karşılığı ve açıklaması ayrı paragraf olarak yazılır.
+ Karşılaştırmalı edebiyat, iki metnin nasıl bir araya geldiğini sorar. Bir konuyu da
+ bir yöntemi de karşılaştırabilirsiniz.
  ```
 
- Almanca metin ana metindir; hemen ardından Türkçe çeviri/açıklama gelir. Kelime kelime parantez içi çeviri kullanılmaz. Sözlük yine ayrı dosyada tutulur; A2+ ve üzeri kelimeler bağlamlarıyla sözlüğe eklenir.
+ **B1 = cümle ölçütü (Satzbau), kelime listesi değil.** Almanca metin ana metindir; cümleleri
+ B1 düzeyinde kalır, kavramlar sadeleştirilmez:
+
+ - kısa cümle (~15–20 kelime); **en fazla bir yan cümle** (`weil / dass / wenn / obwohl / aber / denn`)
+ - etken çatı; Nominalstil zinciri ve Partizipialattribut yok
+ - zaman: Präsens / Perfekt / Präteritum; Konjunktiv II yalnız kibar kalıpta
+ - **terim B1'e çevrilmez:** `das Tertium comparationis`, `die Rezeptionsästhetik`,
+   `die erlebte Rede` olduğu gibi kalır. Anlamı Türkçe paragrafta bir kez açıklanır ve
+   sözlüğe girer. Kelime kelime parantez içi çeviri yine yasaktır.
+ - kaynaktaki uzun/çetrefil cümle **bölünür**: kısa ana cümle + tek yan cümle.
+   (Tek cümlede iki yan cümle varsa bölünmüş sayılmaz.)
+ - **istisna — alıntı:** kaynaktan doğrudan alınan cümle (Zitat) olduğu gibi kalır;
+   altındaki açıklama B1'dir.
+ - frontmatter'a `sprachniveau: B1` ve `format: de-tr` yazılır.
 
 4. **Sen verirsin, ben çıkarım.** Kaynak + aralık senin belirlediğin kadar.
    Tüm kaynakları birden okumam. Yeni kaynak verirsen **mevcut notlara eklerim**,
    baştan yazmam.
 
 5. **Sözlük genişliği korunur.** A1 kelimeler (`das Buch`, `die Schule`) girmez.
+   Sözlük yine ayrı dosyada tutulur ve A2+ kelimeler bağlamlarıyla eklenir.
+   **B1 üstü kalan terimler** (kural 3 gereği sadeleştirilmediği için) sözlükte mutlaka
+   **açıklamasıyla** yer alır; `seviye` sütunu (A2/B1/B2/C1) tercihe bağlıdır.
 
 6. **Her notun sonunda boşluk raporu:** hangi sayfalar işlenmedi.
 
@@ -60,6 +81,20 @@ veya yeni bir ders için:
      yeri ve sayfa aralığı web'den doğrulanır; notun `> [!source]` bloğuna gerçek
      künye (dergi/kitap adı, editör, yıl, sayfa) yazılır.
 
+## Sürüm ve geçmiş
+
+| Tarih | Değişiklik |
+|---|---|
+| 2026-10-01 | Biçim: Almanca + Türkçe alt alta ayrı paragraflar; kelime kelime parantez içi çeviri yok; sözlük ayrı dosya. |
+| 2026-10-06 | Kural 7: her kaynak kendi klasöründe. |
+| **2026-11-10** | **Kural 3 revizyonu:** Almanca cümle yapısı **B1 maks** (kelime/kavram serbest, terim sadeleşmez); başlıklar iki dilli; kural **Türkçe kaynaklar dahil tüm kaynaklar** için. Kural 5'e B1 üstü terim açıklaması eklendi. |
+
+> [!important] Geçmiş notlar
+> **2026-11-10 öncesi yazılmış notlar eski biçimde kalır; yeniden yazılmaz.** Tek dilli
+> (Almanca ağırlıklı) notlar, B1 sınırı olmadan yazılmış notlar ve "kural 3 uygulanmaz"
+> kayıtlı Türkçe-kaynak notları geçerlidir. Yeni not, eski notun üzerine yazılmaz
+> (kural 4); yeni kural yalnız **yeni açılan** notlarda geçerlidir.
+
 ## Dosya düzeni
 
 ```
@@ -69,7 +104,7 @@ veya yeni bir ders için:
   <DERS>/
     <DERS>.md                    ← künye, kaynak künyeleri, indeks, boşluk raporu
     <kaynak-1>/                  ← kaynağa göre klasör (örn. linke/)
-      sayfa-24-27-<konu>.md      ← sayfa notu (Almanca paragraf + altında TR paragraf)
+      sayfa-24-27-<konu>.md      ← sayfa notu (Almanca B1 paragraf + altında TR paragraf)
       konu-01-<konu>.md          ← sayfasız kaynak notu (sunum/slayt)
       sozluk/
         sayfa-24-27-sozluk.md    ← o sayfaların A2+ sözlüğü
