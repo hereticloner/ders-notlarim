@@ -8,15 +8,16 @@ notlar Obsidian ile Markdown formatinda tutulur.
 
 | Ders | Not sayisi |
 | --- | --- |
-| ADE255 | 4 |
-| ADE279 | 64 |
-| ADE345 | 7 |
-| ADE395 | 8 |
+| ADE255 | 8 |
+| ADE279 | 66 |
+| ADE345 | 8 |
+| ADE395 | 17 |
 | ADE407 | 21 |
-| ADE411 | 12 |
-| ADE437 | 21 |
+| ADE411 | 15 |
+| ADE437 | 25 |
 | ADE479 | 7 |
-| ADE489 | 21 |
+| ADE489 | 24 |
+| Yeni klasör | 1 |
 | _arsiv-eski-donem | 1 |
 
 ## Okuma

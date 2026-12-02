@@ -4,14 +4,14 @@ ders: ADE437
 tip: sayfa
 sayfa: "01-04"        # slayt numarası — kaynak .pptx, basılı sayfa yok
 pdf_viewer: "N/A (kaynak .pptx)"
-sozluk: "[[slayt-01-04-sozluk]]"
+sozluk: "[[sozluk/slayt-01-04-sozluk]]"
 kaynak: "4. Sınıf Kennzeichen des „modernen.pptx\""
 tags: [ders/ade437, tip/sayfa, konu/moderne]
 ---
 
 # ADE437 · Slayt 1–4 — Kennzeichen des „modernen" Zeitalters
 
-> 📖 **Sözlük:** [[slayt-01-04-sozluk]]
+> 📖 **Sözlük:** [[sozluk/slayt-01-04-sozluk]]
 > ⚠️ Kaynak `.pptx`; „sayfa" = **slayt numarası**. Basılı sayfa/PDF viewer yok.
 > Özet konu notu: [[konu-02-modern-cagin-ozellikleri]] — bu dosya birebir metin + çeviri.
 

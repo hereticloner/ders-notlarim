@@ -20,7 +20,7 @@ veya yeni bir ders için:
 
 **Bundan sonrası benim işim.** Araç aramam gerekmez, kural bu dosyada.
 
-## Yedi kural
+## Sekiz kural
 
 1. **"Sayfa" = kağıttaki basılı sayfa.** PDF görüntüleyici sayfası DEĞİL.
    Kayma hesaplanır ve notun frontmatter'ına `pdf_viewer:` olarak yazılır.
@@ -81,12 +81,35 @@ veya yeni bir ders için:
      yeri ve sayfa aralığı web'den doğrulanır; notun `> [!source]` bloğuna gerçek
      künye (dergi/kitap adı, editör, yıl, sayfa) yazılır.
 
+8. **Terim açıklaması ve okuyucu düzeyi (2026-11-13 kuralı).** Okuyucu **üniversite 1.
+   sınıf öğrencisi** kabul edilir: alan bilgisi sıfır.
+   - Her teknik terim **ilk geçtiği yerde** açıklanır. Almanca paragrafta terim
+     sadeleştirilmez (kural 3); açıklaması Türkçe paragrafta **kalın terim** +
+     *günlük dilde:* karşılığı olarak verilir.
+   - Şeffaf/A2 bileşikler (`die Kommunikation`, `die Kultur`, `die Wissenschaft`,
+     `die Sprache`, `die Gesellschaft`) açıklanmaz. Kişi ve kurum adları ilk geçtiğinde
+     tek cümleyle tanıtılır (kim, hangi yıl, hangi iş); sayfa boyunca tekrar tanıtılmaz.
+   - Metinde olmayan isim, tarih, sayı, künye ve örnek **uydurulmaz**. Kaynakta
+     karşılığı yoksa cümle kurulmaz; yorum gerekiyorsa `Yorum:` diye ayrılır.
+   - Her notta **sınav için üç cümle** bölümü bulunur: sınav kâğıdına olduğu gibi
+     yazılabilecek, kaynağa bağlı 3–5 cümle.
+   - Bir kavram başka bir kaynağa aitse (ör. Brubaker → Gruppismus) kaynağı adıyla verilir;
+     alıntı uydurulmaz, en fazla birinci yazar + yıl yazılır.
+
+   **Sınav özeti istisnası (2026-11-16):** birden çok kaynağı kapsayan sınav özeti
+   `<DERS>/vize-*.md` / `<DERS>/final-*.md` olarak **ders kökünde** durur (kaynak klasörüne
+   konmaz, çünkü tek kaynağa ait değildir). Kural 3 (iki dilli: Almanca B1 üstte, Türkçe
+   altta), kural 6 (boşluk raporu), kural 7 (`> [!source]` gerçek künye) ve
+   `sprachniveau: B1` + `format: de-tr` frontmatter alanları burada da zorunludur.
+
 ## Sürüm ve geçmiş
 
 | Tarih | Değişiklik |
 |---|---|
 | 2026-10-01 | Biçim: Almanca + Türkçe alt alta ayrı paragraflar; kelime kelime parantez içi çeviri yok; sözlük ayrı dosya. |
 | 2026-10-06 | Kural 7: her kaynak kendi klasöründe. |
+| **2026-11-13** | **Kural 8:** terimler ilk geçtiği yerde günlük dille açıklanır, okuyucu üni 1 kabul edilir, "sınav için üç cümle" bölümü zorunlu, uydurma künye yasak. |
+| **2026-11-16** | **Sınav özeti istisnası** (kural 8 altında): `vize-*.md` ders kökünde; kural 3/6/7 orada da zorunlu. **Linke künye düzeltmesi:** makale S. 24–50 (daha önce 24–37 yazılmıştı), yayıncı sayfasından doğrulandı. Vault `scripts/not_dogrula.py` ile protokol kapıları P1–P6 makine denetimine bağlandı. |
 | **2026-11-10** | **Kural 3 revizyonu:** Almanca cümle yapısı **B1 maks** (kelime/kavram serbest, terim sadeleşmez); başlıklar iki dilli; kural **Türkçe kaynaklar dahil tüm kaynaklar** için. Kural 5'e B1 üstü terim açıklaması eklendi. |
 
 > [!important] Geçmiş notlar
@@ -103,6 +126,7 @@ veya yeni bir ders için:
   README.md                      ← sistem genel tanıtım
   <DERS>/
     <DERS>.md                    ← künye, kaynak künyeleri, indeks, boşluk raporu
+    vize-*.md / final-*.md       ← sınav özeti (ders kökünde; kural 8 istisnası)
     <kaynak-1>/                  ← kaynağa göre klasör (örn. linke/)
       sayfa-24-27-<konu>.md      ← sayfa notu (Almanca B1 paragraf + altında TR paragraf)
       konu-01-<konu>.md          ← sayfasız kaynak notu (sunum/slayt)
