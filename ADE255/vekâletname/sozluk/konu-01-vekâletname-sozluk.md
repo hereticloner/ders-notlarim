@@ -11,6 +11,7 @@ tarih: 2026-11-30
 ilgili_notlar:
   - "konu-01-vekâletname-oege-yapisi.md"
   - "konu-02-ornek-vekaletname-tablosu.md"
+  - "konu-01-ek-ornek-cumleler.md"
 tags: [ders/ade255, sozluk, ceviri, hukuk-dili, vekaletname]
 ---
 
@@ -120,3 +121,21 @@ tags: [ders/ade255, sozluk, ceviri, hukuk-dili, vekaletname]
 3. **der Erbanfall** — „intikal"; miras metinlerinin çekirdek kelimesi.
 4. **das Grundbuch** — „tapu"; tapu geçen her maddenin sabit karşılığı.
 5. **der Antrag** — „takrir/dilekçe"; hem beyan hem başvuru anlamını taşır.
+
+## 6. Ek örneklerin kelimeleri · Wörter der Übungssätze
+
+> Ait olduğu not: **konu 01 ek** ([[konu-01-ek-ornek-cumleler]]). Buradaki kelimeler o beş cümlede geçer;
+> „hoca seti" = kaynak slaytlarda geçiyor, „standart" = slaytlarda yok, günlük Almancadan.
+
+| Almanca | Türkçe | Seviye | Kaynak |
+| --- | --- | --- | --- |
+| tätig sein | görevli olmak, çalışmak | B1 | hoca seti (A/B/C) |
+| tätig in … | …'de görevli / çalışan | B1 | hoca seti (A/B/C) |
+| tätig als … | … olarak görevli | B1 | hoca seti (örnek C) |
+| der Rechtsanwalt | avukat (baroya kayıtlı) | B1 | hoca seti (konu 02 çerçeve) |
+| die Anwaltskammer | baro | B2 | hoca seti (konu 02 çerçeve) |
+| der Beamte | memur, devlet görevlisi | B1 | standart |
+| der Ingenieur | mühendis | A2 | standart |
+| der Schwager | enişte, kayınbirader | A2 | standart |
+| die Parzelle | parsel (tapuya kayıtlı arazi parçası) | B2 | hoca seti (madde 6) |
+| die Erbschaftssteuer | veraset ve intikal vergisi | B2 | hoca seti (madde 12) |
