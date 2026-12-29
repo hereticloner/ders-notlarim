@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-label="Üretim imkanları sınırı eğrisi: eğri üzerinde, içinde ve dışında noktalar">
+  <style>
+    .ax{stroke:#171717;stroke-width:1.5;fill:none}
+    .ppf{stroke:#0047FF;stroke-width:2.5;fill:none}
+    .t{font:13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#6b7280}
+  </style>
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text class="ti" x="80" y="30">Üretim imkanları sınırı (ÜİS)</text>
+  <path class="ax" d="M90,350 L680,350 M90,350 L90,58"/>
+  <path class="ppf" d="M112,96 C 170,120 230,172 300,230 S 470,318 660,326"/>
+
+  <!-- A: eğri üzerinde -->
+  <circle cx="270" cy="205" r="5" fill="#171717"/>
+  <text class="b" x="280" y="200">A</text>
+  <text class="m" x="258" y="228" text-anchor="end">tam kullanım</text>
+
+  <!-- B: içinde -->
+  <circle cx="258" cy="292" r="5" fill="#D64545"/>
+  <text class="b" x="270" y="288">B</text>
+  <text class="m" x="270" y="306">atıl kapasite (eğrinin içi)</text>
+
+  <!-- C: dışında -->
+  <circle cx="470" cy="170" r="5" fill="none" stroke="#D64545" stroke-width="2"/>
+  <text class="b" x="482" y="166">C</text>
+  <text class="m" x="482" y="184">ulaşılamaz (eğrinin dışı)</text>
+
+  <text class="m" x="672" y="366" text-anchor="end">X malı</text>
+  <text class="m" x="78" y="70" text-anchor="end">Y malı</text>
+  <text class="m" x="90" y="400">Eğri üzerindeki her nokta kaynakların tam kullanıldığını gösterir.</text>
+  <text class="m" x="90" y="418">Eğrinin eğimi, bir maldan bir birim daha üretmek için vazgeçilen diğer mal miktarıdır (fırsat maliyeti).</text>
+</svg>

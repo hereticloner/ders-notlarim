@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-label="Öz kaynak yapısı ve kâr yedekleri">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="860" height="500" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Öz kaynak: 5. grup nasıl okunur?</text>
+  <text class="st" x="40" y="52">Sermaye bir borç değil, ortakların işletmedeki hakkıdır.</text>
+  <rect x="40" y="72" width="470" height="52" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="94">500 Sermaye</text>
+  <text class="s" x="56" y="112">ortakların taahhüt ettiği tutar · alacak</text>
+  <rect x="40" y="132" width="470" height="52" rx="8" fill="#FDECEC" stroke="#B42318" stroke-width="1"/>
+  <text class="b" x="56" y="154">− 501 Ödenmemiş Sermaye</text>
+  <text class="s" x="56" y="172">henüz ödenmeyen kısım · borç kalanı</text>
+  <rect x="40" y="192" width="470" height="52" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="b" x="56" y="214">= Ödenmiş sermaye</text>
+  <text class="s" x="56" y="232">bilançoda görünen sermaye = 500 − 501</text>
+  <rect x="40" y="252" width="470" height="52" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="274">52 Sermaye Yedekleri</text>
+  <text class="s" x="56" y="292">ihraç primi · yeniden değerleme artışı</text>
+  <rect x="40" y="312" width="470" height="52" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="334">54 Kâr Yedekleri</text>
+  <text class="s" x="56" y="352">540 yasal · 541 statü · 542 olağanüstü</text>
+  <rect x="40" y="372" width="470" height="52" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="394">57 / 58 Geçmiş yıl · 59 Dönem net kârı</text>
+  <text class="s" x="56" y="412">kâr alacak, zarar borç kalanı verir</text>
+  <rect x="540" y="72" width="280" height="226" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="556" y="96">Kâr yedekleri</text>
+  <text class="s" x="556" y="120">540 Yasal: TTK gereği, sermaye</text>
+  <text class="s" x="556" y="138">şirketlerinde zorunlu.</text>
+  <text class="s" x="556" y="164">541 Statü: ana sözleşme gereği.</text>
+  <text class="s" x="556" y="190">542 Olağanüstü: ihtiyari.</text>
+  <text class="s" x="556" y="216">Şahıs şirketlerinde kâr yedeği</text>
+  <text class="s" x="556" y="234">ayrılması zorunlu değildir.</text>
+  <text class="sd" x="556" y="260">2022-23 S.3 · 2023-24 S.3</text>
+  <text class="sd" x="556" y="278">2025-26 S.2 (13. soru)</text>
+  <rect x="540" y="318" width="280" height="122" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="nb" x="556" y="342">Ödenmiş sermaye sorusu</text>
+  <text class="s" x="556" y="364">Tahsis edilen sermaye</text>
+  <text class="s" x="556" y="382">− ödenmemiş sermaye</text>
+  <text class="b" x="556" y="400">= ödenmiş sermaye</text>
+  <text class="sd" x="556" y="424">2022-23 S.3, 20. soru</text>
+  <text class="s" x="40" y="480">Kâr yedeği sermayeye eklenmez; öz kaynak içinde ayrı kalem olarak durur. Otofinansman = dağıtılmayan kâr.</text>
+</svg>

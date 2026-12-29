@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="Hesap: borç ve alacak tarafları, beş hesap grubunun işleyişi">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="820" height="430" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Hesap: sol taraf borç, sağ taraf alacak</text>
+  <text class="st" x="40" y="52">Kalan = büyük taraf − küçük taraf; kalan, büyük olan tarafta yazılır.</text>
+  <rect x="40" y="72" width="330" height="190" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <rect x="40" y="72" width="330" height="30" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="205" y="92" text-anchor="middle">100 KASA HS.</text>
+  <text class="t" x="52" y="124">1.000  tahsilat</text>
+  <text class="t" x="52" y="148">  500  ortak payı</text>
+  <text class="t" x="205" y="124">700  kırtasiye</text>
+  <text class="s" x="205" y="148">800  kalan</text>
+  <line x1="205" y1="102" x2="205" y2="230" stroke="#D6DAE1"/>
+  <text class="s" x="52" y="250">BORÇ (sol)</text>
+  <text class="s" x="205" y="250">ALACAK (sağ)</text>
+  <text class="s" x="40" y="286">Borç tarafı: giriş, artış. Alacak tarafı: çıkış, azalış.</text>
+  <rect x="392" y="72" width="388" height="190" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="400" y="94">Hesap grubu</text>
+  <text class="b" x="500" y="94">Artış</text>
+  <text class="b" x="580" y="94">Azalış</text>
+  <text class="b" x="668" y="94">Kalan</text>
+  <text class="t" x="400" y="118">Varlık</text>
+  <text class="t" x="500" y="118">Borç</text>
+  <text class="t" x="580" y="118">Alacak</text>
+  <text class="t" x="668" y="118">Borç</text>
+  <text class="t" x="400" y="146">Kaynak</text>
+  <text class="t" x="500" y="146">Alacak</text>
+  <text class="t" x="580" y="146">Borç</text>
+  <text class="t" x="668" y="146">Alacak</text>
+  <text class="t" x="400" y="174">Gelir</text>
+  <text class="t" x="500" y="174">Alacak</text>
+  <text class="t" x="580" y="174">Borç</text>
+  <text class="t" x="668" y="174">Alacak</text>
+  <text class="t" x="400" y="202">Gider</text>
+  <text class="t" x="500" y="202">Borç</text>
+  <text class="t" x="580" y="202">Alacak</text>
+  <text class="t" x="668" y="202">Borç</text>
+  <text class="t" x="400" y="230">Maliyet</text>
+  <text class="t" x="500" y="230">Borç</text>
+  <text class="t" x="580" y="230">Alacak</text>
+  <text class="t" x="668" y="230">Borç</text>
+  <line x1="392" y1="104" x2="780" y2="104" stroke="#D6DAE1"/>
+  <text class="s" x="392" y="288">Maliyet hesapları gider gibi çalışır (borç artar).</text>
+  <rect x="40" y="310" width="740" height="92" rx="8" fill="#FDECEC" stroke="#B42318" stroke-width="1"/>
+  <text class="nr" x="56" y="334">Ters çalışanlar: düzenleyici hesaplar</text>
+  <text class="s" x="56" y="356">501 Ödenmemiş Sermaye → 500 Sermaye'nin tersi (borç kalanı verir, bilançoda 500'den düşülür).</text>
+  <text class="s" x="56" y="376">257 Birikmiş Amortismanlar → 252 Binalar'ın tersi. 129 Şüpheli Alacak Karşılığı → 120 Alıcılar'ın tersi.</text>
+  <text class="s" x="56" y="396">Kural: düzelttiği hesabın tersi tarafta çalışır; bilançoda net değer gösterir.</text>
+</svg>

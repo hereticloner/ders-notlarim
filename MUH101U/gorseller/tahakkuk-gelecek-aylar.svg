@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-label="Gelecek aylara ait ve tahakkuk hesaplarının dörtlü ayrımı">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="860" height="500" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Dört hesabı karıştırmamak: para mı, hak ediş mi?</text>
+  <text class="st" x="40" y="52">İki soru sor: para hareket etti mi? Gelir/gider hak edildi mi?</text>
+  <text class="b" x="300" y="92" text-anchor="middle">nakit hareketi VAR · henüz hak edilmedi</text>
+  <text class="b" x="660" y="92" text-anchor="middle">nakit hareketi YOK · hak edildi</text>
+  <text class="b" x="62" y="176" text-anchor="middle">GELİR</text>
+  <text class="b" x="62" y="356" text-anchor="middle">GİDER</text>
+  <rect x="130" y="112" width="340" height="128" rx="8" fill="#FEF3E2" stroke="#B45309" stroke-width="1"/>
+  <text class="b" x="146" y="140">380 Gelecek Aylara Ait Gelirler</text>
+  <text class="s" x="146" y="162">peşin tahsil edildi, gelir ileri döneme</text>
+  <text class="t" x="146" y="190">kayıt: 102 borç / 380 alacak</text>
+  <text class="sd" x="146" y="212">pasifte · kısa vadeli yabancı kaynak</text>
+  <text class="sd" x="146" y="232">sonraki dönem: 380 borç / 600 alacak</text>
+  <rect x="490" y="112" width="340" height="128" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="b" x="506" y="140">181 Gelir Tahakkukları</text>
+  <text class="s" x="506" y="162">gelir hak edildi, para henüz gelmedi</text>
+  <text class="t" x="506" y="190">kayıt: 181 borç / 642 alacak</text>
+  <text class="sd" x="506" y="212">aktifte · dönen varlık</text>
+  <text class="sd" x="506" y="232">2021-22 S.3, 18. soru bu kalıbı sorar</text>
+  <rect x="130" y="292" width="340" height="128" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="146" y="320">180 Gelecek Aylara Ait Giderler</text>
+  <text class="s" x="146" y="342">peşin ödendi, gider ileri döneme</text>
+  <text class="t" x="146" y="370">kayıt: 180 borç / 102 alacak</text>
+  <text class="sd" x="146" y="392">aktifte · dönen varlık</text>
+  <text class="sd" x="146" y="412">2021-22 S.1, 4. soru bu kalıbı sorar</text>
+  <rect x="490" y="292" width="340" height="128" rx="8" fill="#FDECEC" stroke="#B42318" stroke-width="1"/>
+  <text class="b" x="506" y="320">381 Gider Tahakkukları</text>
+  <text class="s" x="506" y="342">gider doğdu, ödeme yapılmadı</text>
+  <text class="t" x="506" y="370">kayıt: gider borç / 381 alacak</text>
+  <text class="sd" x="506" y="392">pasifte · kısa vadeli yabancı kaynak</text>
+  <text class="sd" x="506" y="412">faturası sonraki dönemde gelir</text>
+  <text class="s" x="40" y="470">Kısa yol: 180/181 aktif (varlık), 380/381 pasif (borç). Tahakkuk = hakkı doğdu, parası yok.</text>
+  <text class="s" x="40" y="490">Gelecek aylar = parası oldu, hakkı yok. Bu iki cümle dört hesabın tamamını ayırır.</text>
+</svg>

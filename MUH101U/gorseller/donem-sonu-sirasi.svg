@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" role="img" aria-label="Dönem sonu işlemlerinin sırası">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="820" height="520" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Dönem sonu işlemleri: sıra değişmez</text>
+  <text class="st" x="40" y="52">Sıra sorularda doğrudan cevap olur; adım atlanırsa mizan tutmaz.</text>
+  <rect x="96" y="68" width="560" height="50" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <circle cx="74" cy="93" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="98" text-anchor="middle">1</text>
+  <text class="b" x="112" y="90">Genel geçici mizan</text>
+  <text class="s" x="112" y="108">dönem içi kayıtların ilk kontrolü</text>
+  <line x1="376" y1="118" x2="376" y2="126" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="126" width="560" height="50" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <circle cx="74" cy="151" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="156" text-anchor="middle">2</text>
+  <text class="b" x="112" y="148">Muhasebe dışı envanter</text>
+  <text class="s" x="112" y="166">sayım: kasa, stok, demirbaş, banka mutabakatı</text>
+  <line x1="376" y1="176" x2="376" y2="184" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="184" width="560" height="50" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <circle cx="74" cy="209" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="214" text-anchor="middle">3</text>
+  <text class="b" x="112" y="206">Ayarlama ve düzeltme kayıtları</text>
+  <text class="s" x="112" y="224">amortisman · karşılık · tahakkuk · reeskont</text>
+  <line x1="376" y1="234" x2="376" y2="242" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="242" width="560" height="50" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <circle cx="74" cy="267" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="272" text-anchor="middle">4</text>
+  <text class="b" x="112" y="264">Kesin mizan</text>
+  <text class="s" x="112" y="282">ayarlamalardan sonra doğruluk kontrolü</text>
+  <line x1="376" y1="292" x2="376" y2="300" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="300" width="560" height="50" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <circle cx="74" cy="325" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="330" text-anchor="middle">5</text>
+  <text class="b" x="112" y="322">Bilanço ve gelir tablosu</text>
+  <text class="s" x="112" y="340">sonuçların tabloya dökülmesi</text>
+  <line x1="376" y1="350" x2="376" y2="358" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="358" width="560" height="50" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <circle cx="74" cy="383" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="388" text-anchor="middle">6</text>
+  <text class="b" x="112" y="380">Kapanış kayıtları</text>
+  <text class="s" x="112" y="398">gelir ve gider hesapları → 690 Dönem Kârı veya Zararı</text>
+  <line x1="376" y1="408" x2="376" y2="416" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="96" y="416" width="560" height="50" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <circle cx="74" cy="441" r="14" fill="#0047FF"/>
+  <text class="w" x="74" y="446" text-anchor="middle">7</text>
+  <text class="b" x="112" y="438">Yeni dönem açılış maddesi</text>
+  <text class="s" x="112" y="456">bilanço kalemleri yeniden borç/alacak</text>
+  <rect x="40" y="478" width="740" height="34" rx="8" fill="#FDECEC" stroke="#B42318" stroke-width="1"/>
+  <text class="nr" x="56" y="500">Geçici mizan dönem sonu işlemi DEĞİLDİR (2023-24 S.2, 15. soru).</text>
+</svg>

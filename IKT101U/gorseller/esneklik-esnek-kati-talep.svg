@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="Esnek ve katı talep: aynı fiyat düşüşünde miktar tepkisi">
+  <style>
+    .ax{stroke:#171717;stroke-width:1.5;fill:none}
+    .de{stroke:#0047FF;stroke-width:2.5;fill:none}
+    .dk{stroke:#D64545;stroke-width:2.5;fill:none}
+    .dash{stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#6b7280}
+  </style>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text class="ti" x="80" y="30">Esneklik: aynı fiyat düşüşü, farklı miktar tepkisi</text>
+  <path class="ax" d="M90,330 L560,330 M90,330 L90,60"/>
+
+  <!-- ortak başlangıç noktası -->
+  <circle cx="150" cy="150" r="4.5" fill="#171717"/>
+
+  <!-- esnek talep: yatık -->
+  <path class="de" d="M150,150 L520,225"/>
+  <text class="b" x="500" y="245" fill="#0047FF">D esnek</text>
+
+  <!-- katı talep: dik -->
+  <path class="dk" d="M150,150 L210,330"/>
+  <text class="b" x="218" y="300" fill="#D64545">D katı</text>
+
+  <!-- fiyat seviyeleri -->
+  <path class="dash" d="M90,150 L150,150 M90,210 L520,210 M170,210 L170,330 M446,210 L446,330"/>
+  <text class="m" x="84" y="154" text-anchor="end">P₀</text>
+  <text class="m" x="84" y="214" text-anchor="end">P₁</text>
+
+  <text class="m" x="170" y="350" text-anchor="middle">Q₁</text>
+  <text class="m" x="446" y="350" text-anchor="middle">Q₂</text>
+  <text class="m" x="552" y="348" text-anchor="end">Miktar</text>
+  <text class="m" x="80" y="70" text-anchor="end">Fiyat</text>
+
+  <text class="m" x="230" y="372">Katı talepte miktar az değişir; esnek talepte çok değişir (|E| &gt; 1).</text>
+</svg>

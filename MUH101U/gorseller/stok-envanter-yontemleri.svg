@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" role="img" aria-label="Aralıklı ve devamlı envanter yöntemlerinde Ticari Mallar hesabı">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="860" height="480" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Aralıklı ve devamlı envanter: 153 nasıl çalışır?</text>
+  <text class="st" x="40" y="52">Aynı hesap, iki farklı kayıt düzeni. Soru hangi yöntemi söylüyorsa ona göre çözülür.</text>
+  <rect x="40" y="72" width="380" height="292" rx="8" fill="#F7F8FA" stroke="#D6DAE1" stroke-width="1"/>
+  <rect x="40" y="72" width="380" height="32" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="230" y="93" text-anchor="middle">Aralıklı envanter</text>
+  <text class="s" x="56" y="128">Dönem içinde malın maliyeti izlenmez.</text>
+  <text class="t" x="56" y="156">Alış   →   153 borç / 320 alacak</text>
+  <text class="t" x="56" y="184">Satış  →   120 borç / 600 alacak</text>
+  <text class="s" x="56" y="212">            (maliyet kaydı yok)</text>
+  <text class="t" x="56" y="240">Dönem sonu sayım   →   621 borç / 153 alacak</text>
+  <text class="s" x="56" y="268">153 kalanı = dönem sonu stok</text>
+  <text class="t" x="56" y="300">Bakiye sorulursa: DB + alışlar − iade − iskonto.</text>
+  <text class="s" x="56" y="322">Dönem sonu stok henüz sayılmadığı için düşülmez.</text>
+  <text class="sd" x="56" y="344">2021-22 S.3, 2023-24 S.1 bu kalıbı sorar.</text>
+  <rect x="440" y="72" width="380" height="292" rx="8" fill="#F7F8FA" stroke="#D6DAE1" stroke-width="1"/>
+  <rect x="440" y="72" width="380" height="32" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="b" x="630" y="93" text-anchor="middle">Devamlı envanter</text>
+  <text class="s" x="456" y="128">Her satışta maliyet de yazılır.</text>
+  <text class="t" x="456" y="156">Alış   →   153 borç / 320 alacak</text>
+  <text class="t" x="456" y="184">Satış  →   120 borç / 600 alacak</text>
+  <text class="t" x="456" y="212">aynı anda   621 borç / 153 alacak</text>
+  <text class="s" x="456" y="240">153 kalanı her an gerçek stok</text>
+  <text class="s" x="456" y="272">Satış iadesinde mal stoğa döner:</text>
+  <text class="t" x="456" y="294">153 borç / 621 alacak</text>
+  <text class="t" x="456" y="322">Bakiye = DB + alışlar − iade − iskonto − SMM</text>
+  <text class="sd" x="456" y="344">2022-23 S.1, 2. soru bu kalıbı sorar.</text>
+  <rect x="40" y="380" width="780" height="84" rx="8" fill="#F7F8FA" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="406">Satılan malın maliyeti (SMM) = Dönem başı stok + Alışlar − Alış iadeleri − Alış iskontoları − Dönem sonu stok</text>
+  <text class="s" x="56" y="430">153 Ticari Mallar hesabının BORÇ tarafı: dönem başı stok, alışlar, alış giderleri (navlun).</text>
+  <text class="s" x="56" y="450">ALACAK tarafı: satışların maliyeti, alış iadeleri, alış iskontoları, dönem sonu stok (envanter kaydı).</text>
+</svg>

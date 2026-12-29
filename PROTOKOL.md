@@ -35,6 +35,10 @@ veya yeni bir ders için:
    cümleli çeviri/özet olur) ve İngilizce kaynak dahil. **Başlıklar iki dilli** yazılır:
    `## Themen oder Methoden? — Konular mı, Yöntemler mi?`
 
+   **İkinci üniversite istisnası (2026-12-03):** yalnız Türkçe yürütülen AÖF/ikinci
+   üniversite derslerinde not **tek dilli Türkçe** yazılır (`format: tr` + `dil: tr`);
+   Almanca blok ve `sprachniveau` aranmaz. Terim yine ilk geçtiği yerde açıklanır.
+
  ```
  Die Komparatistik fragt, wie zwei Texte zusammenkommen. Man kann ein Thema
  vergleichen oder eine Methode.
@@ -56,6 +60,8 @@ veya yeni bir ders için:
    (Tek cümlede iki yan cümle varsa bölünmüş sayılmaz.)
  - **istisna — alıntı:** kaynaktan doğrudan alınan cümle (Zitat) olduğu gibi kalır;
    altındaki açıklama B1'dir.
+ - **Çeviri kapsamı:** ana Almanca paragrafların Türkçesi zorunlu; madde işaretleri ve
+   basit Almanca cümleler Türkçesiz olabilir. Notta en az bir Türkçe paragraf bulunur.
  - frontmatter'a `sprachniveau: B1` ve `format: de-tr` yazılır.
 
 4. **Sen verirsin, ben çıkarım.** Kaynak + aralık senin belirlediğin kadar.
@@ -80,6 +86,8 @@ veya yeni bir ders için:
    - **Not çıkarırken internet/mcp araştırması kullanılır:** yazar, makale adı, yayın
      yeri ve sayfa aralığı web'den doğrulanır; notun `> [!source]` bloğuna gerçek
      künye (dergi/kitap adı, editör, yıl, sayfa) yazılır.
+   - Frontmatter'da ayrıca `kaynak:` alanı tutmak opsiyoneldir; künye `> [!source]`
+     bloğunda yeterlidir.
 
 8. **Terim açıklaması ve okuyucu düzeyi (2026-11-13 kuralı).** Okuyucu **üniversite 1.
    sınıf öğrencisi** kabul edilir: alan bilgisi sıfır.
@@ -91,8 +99,8 @@ veya yeni bir ders için:
      tek cümleyle tanıtılır (kim, hangi yıl, hangi iş); sayfa boyunca tekrar tanıtılmaz.
    - Metinde olmayan isim, tarih, sayı, künye ve örnek **uydurulmaz**. Kaynakta
      karşılığı yoksa cümle kurulmaz; yorum gerekiyorsa `Yorum:` diye ayrılır.
-   - Her notta **sınav için üç cümle** bölümü bulunur: sınav kâğıdına olduğu gibi
-     yazılabilecek, kaynağa bağlı 3–5 cümle.
+   - Her notta **sınav için üç cümle** bölümü önerilir (zorunlu değildir): sınav
+     kâğıdına olduğu gibi yazılabilecek, kaynağa bağlı 3–5 cümle.
    - Bir kavram başka bir kaynağa aitse (ör. Brubaker → Gruppismus) kaynağı adıyla verilir;
      alıntı uydurulmaz, en fazla birinci yazar + yıl yazılır.
 
@@ -101,11 +109,14 @@ veya yeni bir ders için:
    konmaz, çünkü tek kaynağa ait değildir). Kural 3 (iki dilli: Almanca B1 üstte, Türkçe
    altta), kural 6 (boşluk raporu), kural 7 (`> [!source]` gerçek künye) ve
    `sprachniveau: B1` + `format: de-tr` frontmatter alanları burada da zorunludur.
+   `muhtemel sorular` bölümü önerilir; zorunlu değildir.
 
 ## Sürüm ve geçmiş
 
 | Tarih | Değişiklik |
 |---|---|
+| **2026-12-03** | **İkinci üniversite istisnası:** yalnız Türkçe yürütülen AÖF derslerinde not `format: tr` + `dil: tr` ile tek dilli Türkçe; `not_dogrula.py` P1/P4 bu biçimi tanır (Almanca blok/sprachniveau aranmaz). |
+| **2026-12-03** | **Çeviri kapsamı:** ana Almanca paragrafların Türkçesi zorunlu; madde ve basit cümleler Türkçesiz olabilir. `not_dogrula.py` P1–P6/S1–S2 kapıları, `tip` kümesi, dolu bölüm kontrolü ve testler güncellendi. **P5/P6 opsiyonel:** sınav bölümü ve frontmatter `kaynak` alanı yoksa not düşmez; varsa raporlanır. |
 | 2026-10-01 | Biçim: Almanca + Türkçe alt alta ayrı paragraflar; kelime kelime parantez içi çeviri yok; sözlük ayrı dosya. |
 | 2026-10-06 | Kural 7: her kaynak kendi klasöründe. |
 | **2026-11-13** | **Kural 8:** terimler ilk geçtiği yerde günlük dille açıklanır, okuyucu üni 1 kabul edilir, "sınav için üç cümle" bölümü zorunlu, uydurma künye yasak. |

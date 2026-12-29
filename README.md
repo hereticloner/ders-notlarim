@@ -8,15 +8,17 @@ notlar Obsidian ile Markdown formatinda tutulur.
 
 | Ders | Not sayisi |
 | --- | --- |
-| ADE255 | 8 |
-| ADE279 | 66 |
+| ADE255 | 12 |
+| ADE279 | 71 |
 | ADE345 | 8 |
 | ADE395 | 17 |
-| ADE407 | 21 |
-| ADE411 | 15 |
-| ADE437 | 25 |
+| ADE407 | 23 |
+| ADE411 | 23 |
+| ADE437 | 26 |
 | ADE479 | 7 |
 | ADE489 | 24 |
+| IKT101U | 16 |
+| MUH101U | 23 |
 | Yeni klasör | 1 |
 | _arsiv-eski-donem | 1 |
 

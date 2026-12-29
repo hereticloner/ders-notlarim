@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-label="Duran varlık grupları haritası ve dönen varlıkla karışan kalemler">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="880" height="500" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">2. grup: duran varlıklar haritası</text>
+  <text class="st" x="40" y="52">Soru 'bu grupta yer almaz' diyorsa ilk rakama bak: 1 ve 2 dönen, 2 ve 3 duran değil — kod ilk hanesi grup.</text>
+  <rect x="40" y="70" width="240" height="36" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="160" y="94" text-anchor="middle">2  DURAN VARLIKLAR</text>
+  <rect x="40" y="118" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="52" y="138">22 Ticari Alacaklar</text>
+  <text class="s" x="52" y="154">220 Alıcılar · 221 Alacak Senetleri</text>
+  <rect x="300" y="118" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="312" y="138">23 Diğer Alacaklar</text>
+  <text class="s" x="312" y="154">231 Ortaklardan · 235 Personelden</text>
+  <rect x="40" y="172" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="52" y="192">24 Mali Duran Varlıklar</text>
+  <text class="s" x="52" y="208">240 Bağlı Menkul · 242 İştirak · 245</text>
+  <rect x="300" y="172" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="312" y="192">25 Maddi Duran Varlıklar</text>
+  <text class="s" x="312" y="208">250 Arazi · 252 Bina · 254 Taşıt · 255</text>
+  <rect x="40" y="226" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="52" y="246">26 Maddi Olmayan Duran</text>
+  <text class="s" x="52" y="262">260 Haklar · 261 Şerefiye · 264 Özel M.</text>
+  <rect x="300" y="226" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="312" y="246">27 Özel Tükenmeye Tabi</text>
+  <text class="s" x="312" y="262">271 Arama · 272 Hazırlık-Geliştirme</text>
+  <rect x="40" y="280" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="52" y="300">28 Gelecek Yıllara Ait</text>
+  <text class="s" x="52" y="316">280 Giderler · 281 Gelir Tahakkukları</text>
+  <rect x="300" y="280" width="250" height="44" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="312" y="300">29 Diğer Duran Varlıklar</text>
+  <text class="s" x="312" y="316">291 Gelecek yıllarda indirilecek KDV</text>
+  <rect x="40" y="336" width="480" height="44" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="ng" x="56" y="356">25 Maddi duran = amortismana tabi</text>
+  <text class="s" x="56" y="372">250, 251, 252, 253, 254, 255, 256 · birikmişi 257</text>
+  <rect x="560" y="70" width="280" height="310" rx="8" fill="#FDECEC" stroke="#B42318" stroke-width="1"/>
+  <text class="nr" x="576" y="96">Dönen varlıkla karışanlar</text>
+  <text class="s" x="576" y="124">110 Hisse Senetleri → dönen</text>
+  <text class="s" x="576" y="146">120 Alıcılar → dönen</text>
+  <text class="s" x="576" y="168">153 Ticari Mallar → dönen</text>
+  <text class="s" x="576" y="190">180 Gelecek Aylara Ait Gider → dönen</text>
+  <text class="s" x="576" y="212">220 Alıcılar → DURAN (vadeli)</text>
+  <text class="s" x="576" y="234">240 Bağlı Menkul Kıymet → duran</text>
+  <text class="s" x="576" y="256">280 Gelecek Yıllara Ait Gider → duran</text>
+  <text class="b" x="576" y="288">Amortismana tabi olmayanlar:</text>
+  <text class="s" x="576" y="308">240, 242, 245 (mali duran)</text>
+  <text class="s" x="576" y="328">250 Arazi ve Arsalar</text>
+  <text class="sd" x="576" y="350">2021-22 S.1 (7. soru) bu tuzağı sorar</text>
+  <text class="s" x="40" y="412">Duran varlık = bir yıldan uzun süre işletmede kullanılacak veya elde tutulacak varlık.</text>
+  <text class="s" x="40" y="432">Ticari alacaklar hem 12 (dönen) hem 22 (duran) grupta olabilir; vade ayrımı belirler.</text>
+  <text class="s" x="40" y="452">Arazi ve arsalar tükenmez, amortisman ayrılmaz; binalar ayrılır.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-label="Arz ve talep: eğri üzerinde hareket ve eğrinin sağa kayması">
+  <style>
+    .ax{stroke:#171717;stroke-width:1.5;fill:none}
+    .d{stroke:#0047FF;stroke-width:2.5;fill:none}
+    .s{stroke:#D64545;stroke-width:2.5;fill:none}
+    .dash{stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+    .t{font:13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#6b7280}
+  </style>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#171717"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" fill="#ffffff"/>
+
+  <!-- Panel A: hareket -->
+  <text class="ti" x="80" y="30">1) Hareket — malın kendi fiyatı değişir</text>
+  <path class="ax" d="M80,300 L360,300 M80,300 L80,58"/>
+  <path class="d" d="M110,90 L340,270"/>
+  <path class="s" d="M110,270 L340,90"/>
+  <path class="dash" d="M225,180 L225,300 M225,180 L80,180"/>
+  <circle cx="225" cy="180" r="4.5" fill="#171717"/>
+  <text class="b" x="232" y="174">E</text>
+  <text class="b" x="348" y="276">D</text>
+  <text class="b" x="348" y="92">S</text>
+  <text class="m" x="72" y="185" text-anchor="end">P*</text>
+  <text class="m" x="225" y="320" text-anchor="middle">Q*</text>
+  <text class="m" x="80" y="352">Fiyat değişince denge, aynı eğriler üzerinde kayar.</text>
+
+  <!-- Panel B: kayma -->
+  <text class="ti" x="470" y="30">2) Kayma — diğer faktörler değişir</text>
+  <path class="ax" d="M470,300 L750,300 M470,300 L470,58"/>
+  <path class="d" d="M495,105 L715,275"/>
+  <path class="d" stroke-opacity="0.55" d="M525,80 L745,250"/>
+  <path class="s" d="M495,275 L715,105"/>
+  <circle cx="605" cy="190" r="4.5" fill="#171717"/>
+  <circle cx="636" cy="166" r="4.5" fill="#0047FF"/>
+  <path d="M605,186 L630,168" stroke="#171717" stroke-width="1.5" marker-end="url(#ok)"/>
+  <text class="b" x="597" y="210">E</text>
+  <text class="b" x="644" y="160" fill="#0047FF">E′</text>
+  <text class="b" x="486" y="104" fill="#0047FF">D</text>
+  <text class="b" x="722" y="76" fill="#0047FF">D′</text>
+  <text class="b" x="722" y="112" fill="#D64545">S</text>
+  <path class="dash" d="M636,166 L636,300 M636,166 L470,166"/>
+  <text class="m" x="462" y="171" text-anchor="end">P′</text>
+  <text class="m" x="636" y="320" text-anchor="middle">Q′</text>
+  <text class="m" x="470" y="352">Talep sağa kayarsa denge fiyatı ve miktarı yükselir.</text>
+</svg>

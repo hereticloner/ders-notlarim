@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" role="img" aria-label="Bilanço eşitliği: varlıklar solda, kaynaklar sağda">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="820" height="460" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Bilanço eşitliği: iki taraf her zaman eşit</text>
+  <text class="st" x="40" y="52">Sol taraf neye sahip (varlıklar), sağ taraf nereden geldi (kaynaklar).</text>
+  <rect x="40" y="70" width="350" height="296" rx="8" fill="#F7F8FA" stroke="#D6DAE1" stroke-width="1"/>
+  <rect x="40" y="70" width="350" height="34" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="215" y="92" text-anchor="middle">AKTİF · Varlıklar</text>
+  <rect x="56" y="118" width="318" height="100" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="70" y="142">1  Dönen Varlıklar</text>
+  <text class="s" x="70" y="162">nakit · alacak · stok</text>
+  <text class="s" x="70" y="182">bir yıl içinde paraya döner</text>
+  <text class="sd" x="70" y="202">100 Kasa · 120 Alıcılar · 153 Mal</text>
+  <rect x="56" y="232" width="318" height="118" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="70" y="256">2  Duran Varlıklar</text>
+  <text class="s" x="70" y="276">bina · makine · taşıt · haklar</text>
+  <text class="s" x="70" y="296">bir yıldan uzun süre kullanılır</text>
+  <text class="sd" x="70" y="316">252 Binalar · 254 Taşıtlar · 260 Haklar</text>
+  <text class="sd" x="70" y="336">amortismana tabi tutulur</text>
+  <rect x="430" y="70" width="350" height="296" rx="8" fill="#F7F8FA" stroke="#D6DAE1" stroke-width="1"/>
+  <rect x="430" y="70" width="350" height="34" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="605" y="92" text-anchor="middle">PASİF · Kaynaklar</text>
+  <rect x="446" y="118" width="318" height="86" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="460" y="142">3  Kısa Vadeli Yabancı Kaynaklar</text>
+  <text class="s" x="460" y="162">satıcılar · banka kredisi · ödenecek vergi</text>
+  <text class="s" x="460" y="182">bir yıl içinde ödenecek</text>
+  <rect x="446" y="214" width="318" height="66" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="460" y="238">4  Uzun Vadeli Yabancı Kaynaklar</text>
+  <text class="s" x="460" y="258">bir yıldan uzun vadeli borç</text>
+  <rect x="446" y="290" width="318" height="60" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="460" y="314">5  Öz Kaynaklar</text>
+  <text class="s" x="460" y="334">sermaye + yedekler + kâr</text>
+  <rect x="40" y="384" width="740" height="60" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="b" x="60" y="410">Varlıklar = Yabancı Kaynaklar + Öz Kaynaklar</text>
+  <text class="s" x="60" y="432">Öz Kaynak = Varlıklar − Borçlar   →   2021-22 S.1, 2025-26 S.1</text>
+</svg>

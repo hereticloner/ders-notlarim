@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" width="820" height="410" role="img" aria-label="KDV döngüsü: indirilecek ve hesaplanan KDV mahsubu">
+  <style>.t{font:13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.b{font:600 13px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.ti{font:600 16px 'Inter','Segoe UI',system-ui,sans-serif;fill:#171717}.st{font:12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.s{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#6b7280}.sd{font:11px 'Inter','Segoe UI',system-ui,sans-serif;fill:#8b93a1}.w{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#ffffff}.nb{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#0047FF}.nr{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B42318}.ng{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#1A7F37}.na{font:600 12px 'Inter','Segoe UI',system-ui,sans-serif;fill:#B45309}</style>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3AF"/></marker></defs>
+  <rect width="820" height="410" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">KDV: alışta borç, satışta alacak, farkı öde</text>
+  <text class="st" x="40" y="52">KDV bir gider değildir; malın maliyetine eklenmez, devlete karşı hesaplaşmadır.</text>
+  <rect x="40" y="76" width="330" height="84" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="56" y="100">Alış faturası</text>
+  <text class="nb" x="56" y="122">191 İndirilecek KDV · borç</text>
+  <text class="s" x="56" y="144">ödediğin KDV → devletten alacağın</text>
+  <rect x="450" y="76" width="330" height="84" rx="8" fill="#ffffff" stroke="#D6DAE1" stroke-width="1"/>
+  <text class="b" x="466" y="100">Satış faturası</text>
+  <text class="nb" x="466" y="122">391 Hesaplanan KDV · alacak</text>
+  <text class="s" x="466" y="144">tahsil ettiğin KDV → devlete borcun</text>
+  <rect x="280" y="196" width="260" height="48" rx="8" fill="#EEF3FF" stroke="#0047FF" stroke-width="1"/>
+  <text class="b" x="410" y="225" text-anchor="middle">Mahsup: 391 − 191</text>
+  <line x1="205" y1="162" x2="300" y2="194" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="615" y1="162" x2="520" y2="194" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="40" y="286" width="330" height="84" rx="8" fill="#EAF5EC" stroke="#1A7F37" stroke-width="1"/>
+  <text class="ng" x="56" y="310">391 > 191  →  ödenecek</text>
+  <text class="s" x="56" y="332">360 Ödenecek Vergi ve Fonlar · borç</text>
+  <text class="s" x="56" y="352">fark vergi dairesine ödenir</text>
+  <rect x="450" y="286" width="330" height="84" rx="8" fill="#FEF3E2" stroke="#B45309" stroke-width="1"/>
+  <text class="na" x="466" y="310">191 > 391  →  devreder</text>
+  <text class="s" x="466" y="332">190 Devreden KDV · borç</text>
+  <text class="s" x="466" y="352">fark sonraki dönemde indirilir</text>
+  <line x1="340" y1="246" x2="205" y2="284" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="480" y1="246" x2="615" y2="284" stroke="#9AA3AF" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text class="s" x="40" y="396">2022-23 S.1: 6.000 TL asma tavan + %18 KDV → 191 borç 1.080 · 264 Özel Maliyetler borç 6.000 · 100 Kasa alacak 7.080.</text>
+</svg>

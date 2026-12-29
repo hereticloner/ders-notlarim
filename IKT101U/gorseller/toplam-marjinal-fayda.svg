@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-label="Toplam fayda ve marjinal fayda ilişkisi; marjinal fayda sıfırken toplam fayda maksimum">
+  <style>
+    .ax{stroke:#171717;stroke-width:1.5;fill:none}
+    .tu{stroke:#0047FF;stroke-width:2.5;fill:none}
+    .mu{stroke:#D64545;stroke-width:2.5;fill:none}
+    .dash{stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#6b7280}
+  </style>
+  <rect width="680" height="430" fill="#ffffff"/>
+  <text class="ti" x="80" y="30">Toplam fayda (TU) ve marjinal fayda (MU)</text>
+  <path class="ax" d="M80,340 L620,340 M80,340 L80,50"/>
+
+  <!-- TU: tepe (470,86) -->
+  <path class="tu" d="M100,310 C 200,220 300,140 380,105 C 420,88 450,84 470,86 C 520,92 560,120 600,160"/>
+  <text class="b" x="604" y="178" fill="#0047FF">TU</text>
+
+  <!-- MU: sıfırı TU tepesinde keser -->
+  <path class="mu" d="M110,60 L470,340"/>
+  <path class="mu" stroke-dasharray="5 4" d="M470,340 L520,378"/>
+  <text class="b" x="118" y="56" fill="#D64545">MU</text>
+
+  <path class="dash" d="M470,86 L470,340"/>
+  <circle cx="470" cy="86" r="4.5" fill="#171717"/>
+  <text class="m" x="480" y="76">MU = 0</text>
+  <text class="m" x="454" y="58" text-anchor="end">TU maksimum</text>
+  <text class="m" x="454" y="76" text-anchor="end">(doyum noktası)</text>
+
+  <text class="m" x="90" y="366">MU = ΔTU / ΔQ</text>
+  <text class="m" x="512" y="398">MU &lt; 0 → TU azalır</text>
+  <text class="m" x="612" y="366" text-anchor="end">Miktar (Q)</text>
+  <text class="m" x="70" y="62" text-anchor="end">Fayda</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-label="Maliyet eğrileri: marjinal maliyet, ortalama toplam maliyet, ortalama değişken maliyet ve kapanma noktası">
+  <style>
+    .ax{stroke:#171717;stroke-width:1.5;fill:none}
+    .mc{stroke:#0047FF;stroke-width:2.5;fill:none}
+    .atc{stroke:#D64545;stroke-width:2.5;fill:none}
+    .avc{stroke:#0F9D58;stroke-width:2.5;fill:none}
+    .dash{stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#6b7280}
+  </style>
+  <rect width="720" height="430" fill="#ffffff"/>
+  <text class="ti" x="80" y="30">Maliyet eğrileri ve kapanma noktası</text>
+  <path class="ax" d="M80,350 L650,350 M80,350 L80,50"/>
+
+  <!-- AVC: minimumu (330,224) -->
+  <path class="avc" d="M110,258 Q 220,224 330,224 Q 470,224 640,140"/>
+  <text class="b" x="648" y="150" fill="#0F9D58">AVC</text>
+
+  <!-- ATC: minimumu (410,152) -->
+  <path class="atc" d="M110,120 Q 270,152 410,152 Q 520,152 650,92"/>
+  <text class="b" x="658" y="92" fill="#D64545">ATC</text>
+
+  <!-- MC: her ikisini kendi minimumlarında keser -->
+  <path class="mc" d="M120,318 C 200,278 270,250 330,224 C 365,208 385,182 410,152 C 460,102 540,62 610,52"/>
+  <text class="b" x="618" y="46" fill="#0047FF">MC</text>
+
+  <path class="dash" d="M330,224 L330,350 M410,152 L410,350"/>
+  <circle cx="330" cy="224" r="4.5" fill="#171717"/>
+  <circle cx="410" cy="152" r="4.5" fill="#171717"/>
+
+  <text class="m" x="330" y="370" text-anchor="middle">min AVC → kapanma noktası</text>
+  <text class="m" x="450" y="392" text-anchor="middle">min ATC → başabaş noktası</text>
+  <text class="m" x="648" y="344" text-anchor="end">Üretim (Q)</text>
+  <text class="m" x="70" y="62" text-anchor="end">Maliyet</text>
+  <text class="m" x="80" y="418">MC, AVC ve ATC'yi kendi minimumlarında keser. Tam rekabette arz eğrisi MC'nin AVC üstündeki kısmıdır.</text>
+</svg>

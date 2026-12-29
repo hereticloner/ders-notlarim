@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Piyasa türleri: tam rekabetten tek ele doğru satıcı sayısı ve fiyat gücü">
+  <style>
+    .b{font:600 13px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .ti{font:600 14px "Inter","Segoe UI",system-ui,sans-serif;fill:#171717}
+    .m{font:12px "Inter","Segoe UI",system-ui,sans-serif;fill:#4b5563}
+    .bar{stroke:#171717;stroke-width:1.2}
+  </style>
+  <defs>
+    <marker id="ok2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#171717"/>
+    </marker>
+  </defs>
+  <rect width="760" height="320" fill="#ffffff"/>
+  <text class="ti" x="40" y="32">Piyasa türleri: satıcı sayısı azalır, fiyat gücü artar</text>
+
+  <g class="bar">
+    <rect x="40" y="120" width="130" height="52" fill="#EAF0FF"/>
+    <rect x="170" y="120" width="140" height="52" fill="#DCE6FF"/>
+    <rect x="310" y="120" width="130" height="52" fill="#CBD9FF"/>
+    <rect x="440" y="120" width="100" height="52" fill="#B4C7FF"/>
+    <rect x="540" y="120" width="140" height="52" fill="#9DB5FF"/>
+  </g>
+
+  <text class="b" x="105" y="112" text-anchor="middle">Tam rekabet</text>
+  <text class="m" x="105" y="190" text-anchor="middle">çok satıcı</text>
+  <text class="m" x="105" y="206" text-anchor="middle">homojen ürün</text>
+  <text class="m" x="105" y="222" text-anchor="middle">fiyat alıcı</text>
+
+  <text class="b" x="240" y="112" text-anchor="middle">Tekelci rekabet</text>
+  <text class="m" x="240" y="190" text-anchor="middle">çok satıcı</text>
+  <text class="m" x="240" y="206" text-anchor="middle">farklılaştırılmış ürün</text>
+  <text class="m" x="240" y="222" text-anchor="middle">giriş serbest</text>
+
+  <text class="b" x="375" y="112" text-anchor="middle">Oligopol</text>
+  <text class="m" x="375" y="190" text-anchor="middle">az satıcı</text>
+  <text class="m" x="375" y="206" text-anchor="middle">karşılıklı bağımlı</text>
+  <text class="m" x="375" y="222" text-anchor="middle">giriş kısıtlı</text>
+
+  <text class="b" x="490" y="112" text-anchor="middle">Düopol</text>
+  <text class="m" x="490" y="190" text-anchor="middle">iki satıcı</text>
+  <text class="m" x="490" y="206" text-anchor="middle">karşılıklı bağımlı</text>
+
+  <text class="b" x="610" y="112" text-anchor="middle">Tekel</text>
+  <text class="m" x="610" y="190" text-anchor="middle">tek satıcı</text>
+  <text class="m" x="610" y="206" text-anchor="middle">giriş engelli</text>
+  <text class="m" x="610" y="222" text-anchor="middle">fiyat yapıcı</text>
+
+  <path d="M48,96 L700,96" stroke="#171717" stroke-width="1.2" marker-end="url(#ok2)"/>
+  <text class="m" x="374" y="84" text-anchor="middle">satıcı sayısı azalır → fiyat gücü artar</text>
+
+  <text class="m" x="40" y="272">Monopson: alıcı tarafında tek aktör (çok satıcı, tek alıcı) — fiyatı alıcı belirler.</text>
+  <text class="m" x="40" y="292">Tekel: satıcı tarafında tek aktör. İkisi karıştırılmamalı.</text>
+</svg>
